@@ -1,0 +1,13 @@
+# Compiled class files and build directories
+*.class
+build/
+
+# NetBeans private configurations (Protects local paths/usernames)
+nbproject/private/
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+Thumbs.db
+.DS_Store
